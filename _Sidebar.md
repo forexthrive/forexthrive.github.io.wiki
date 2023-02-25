@@ -1,0 +1,7 @@
+* [Home](https://github.com/forexthrive/forexthrive.github.io/wiki)
+* [Getting Started](https://github.com/forexthrive/forexthrive.github.io/wiki)
+* [How it Works](https://github.com/forexthrive/forexthrive.github.io/wiki)
+* [How To Use](https://github.com/forexthrive/forexthrive.github.io/wiki)
+* [Operations](https://github.com/forexthrive/forexthrive.github.io/wiki)
+* [Configuration](https://github.com/forexthrive/forexthrive.github.io/wiki)
+* [FAQ](https://github.com/forexthrive/forexthrive.github.io/wiki)
